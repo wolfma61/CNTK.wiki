@@ -6,7 +6,7 @@
 * [How do I...](https://github.com/Microsoft/CNTK/wiki/How-do-I)
 * [[Troubleshoot CNTK]]
 
-**Getting Started1**
+**Getting Started**
 * [Setting up CNTK for Use](./Setup-CNTK-on-your-machine)
 * [[CNTK Usage Overview]]
 * [[Tutorials]]
